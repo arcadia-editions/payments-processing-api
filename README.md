@@ -1,9 +1,9 @@
 # payments-processing-api
 
 > [!IMPORTANT]
-> **The application was not built from the new specs.** The original version of this repository is the tag `website-docs/2026-12`.
+> **The application was not built from the new specs.** `main` is the current spec, and `website-docs/2026-12` the original one.
 >
-> `payments-processing-service-java` was built from [`release/service-all/v0.2.2`](https://github.com/arcadia-editions/payments-processing-api/tree/release/service-all/v0.2.2), not from what came later. The new use cases, event models and flow are in [orders-domain](https://github.com/arcadia-editions/orders-domain), [catalog-domain](https://github.com/arcadia-editions/catalog-domain) and [fulfillment-domain](https://github.com/arcadia-editions/fulfillment-domain), tag `spec/2026-12`. The specs keep evolving, and the code is not rebuilt from them.
+> Which code corresponds to which tag of the specs is in the README of each service: [payments-processing-service-java](https://github.com/arcadia-editions/payments-processing-service-java).
 
 AsyncAPI-first service repository for the Arcadia Editions payment contracts.
 
